@@ -4,7 +4,7 @@
 
 - **Date:** October 2023  
 - **Topic:** Cognitive Science, Leadership Psychology, Organizational Behavior  
-- **Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+- **Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
 - **Read Time:** 15 Minutes  
 
 ---
@@ -134,5 +134,5 @@ By migrating from unexamined, reactive patterns to conscious, designed perceptua
 
 ---
 
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
-**Formal Citation:** F. Dion, Ph.D. (2023). *White Paper: The Perceptual Contract*. TUOS Press. [https://doi.org/10.5281/zenodo.18398630](https://doi.org/10.5281/zenodo.18398630)
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+**Formal Citation:** Dion Fryson, Ph.D. (2023). *White Paper: The Perceptual Contract*. TUOS Press. [https://doi.org/10.5281/zenodo.18398630](https://doi.org/10.5281/zenodo.18398630)
